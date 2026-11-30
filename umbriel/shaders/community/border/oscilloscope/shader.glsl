@@ -4,7 +4,7 @@
 
 // 64-band additive standing-wave border oscilloscope for Umbriel compositor.
 
-const vec4 EDGE_MASK = vec4(1.0, 1.0, 0.0, 0.0); // (bottom, top, left, right)
+const vec4  EDGE_MASK    = vec4(1.0, 1.0, 0.0, 0.0); // (bottom, top, left, right)
 const float BASELINE_PX  = 8.0;
 const float AMPLITUDE_PX = 2.25;
 

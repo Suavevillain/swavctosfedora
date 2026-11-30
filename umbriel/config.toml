@@ -14,8 +14,7 @@
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
 files = [
-    "/usr/share/umbriel/effects/cursor/glow/effect.toml",
-    "/usr/share/umbriel/effects/border/audio/effect.toml",
+    "shaders/community/border/spectrum/effect.toml",
     "shaders/community/border/oscilloscope/effect.toml",
 ]
 
@@ -211,13 +210,14 @@ mode = "off"
 # [colors]
 # backdrop = "#000000FF"
 
+
 # ==============================================================================
 # Effects
 # Cursor: Glow
 # Border: Audio-reactive
 
 [effects]
-border = ""
+border = "oscilloscope"
 
 # ==============================================================================
 # Input
