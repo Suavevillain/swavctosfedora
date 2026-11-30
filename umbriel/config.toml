@@ -217,7 +217,7 @@ mode = "off"
 # Border: Audio-reactive
 
 [effects]
-cursor = "glow"
+#cursor = "glow"
 border = "oscilloscope"
 
 [effects.preset.audio-scope]
@@ -332,7 +332,7 @@ scroll_button = "MouseMiddle"
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+Ctrl+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
@@ -519,6 +519,10 @@ default_output = "DP-2"
 match.app_id = "vesktop"
 default_output = "HDMI-A-2"
 
+[[window_rule]]
+match.app_id = "vivaldi-ajinkohnfhbdebdnggdbjkgjflfhcnkk-Default"
+default_output = "HDMI-A-2"
+
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
 # match.app_id = "^steam_app_.*$"
@@ -699,3 +703,4 @@ curve = "spring:1,900"
 [environment]
 ELECTRON_OZONE_PLATFORM_HINT = "auto"
 SDL_VIDEODRIVER = "wayland"
+QT_STYLE_OVERRIDE = "kvantum"
