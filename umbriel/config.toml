@@ -271,7 +271,7 @@ scroll_button = "MouseMiddle"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
 # Apps 
-"Mod+Z" = { action = "spawn zen-browser", repeat = false }
+"Mod+Z" = { action = "spawn waterfox", repeat = false }
 "Alt+B" = { action = "spawn vivaldi-stable", repeat = false }
 "Mod+N" = { action = "spawn nautilus --new-window", repeat = false }
 "Alt+E" = { action = "spawn flatpak run com.tomjwatson.Emote", repeat = false }
@@ -289,9 +289,10 @@ scroll_button = "MouseMiddle"
 "Mod+Shift+Slash" = "cheatsheet-toggle"
 
 #screenshots
-"Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh region"
-"Ctrl+Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh screen"
-"Alt+Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh window"
+"Print" = "spawn noctalia msg screenshot-region"
+"Ctrl+Print" = "spawn noctalia msg screenshot-window"
+"Alt+Print" = "spawn noctalia msg screenshot-fullscreen"
+
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
@@ -453,6 +454,12 @@ match.app_id = "^kitty$"
 default_floating_size_px = { width = 900, height = 600 }
 default_maximize = false
 
+# Kitty glass effect
+[[window_rule]]
+match.app_id = "^kitty$"
+blur = true
+blur_optimized = false
+opacity = 0.90
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
