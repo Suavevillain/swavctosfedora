@@ -217,12 +217,7 @@ mode = "off"
 # Border: Audio-reactive
 
 [effects]
-#cursor = "glow"
-border = "oscilloscope"
-
-[effects.preset.audio-scope]
-kind = "border"
-shader = "audio-scope.glsl"
+border = ""
 
 # ==============================================================================
 # Input
@@ -292,6 +287,11 @@ scroll_button = "MouseMiddle"
 
 #showkeybindings
 "Mod+Shift+Slash" = "cheatsheet-toggle"
+
+#screenshots
+"Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh region"
+"Ctrl+Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh screen"
+"Alt+Print" = "spawn $HOME/.local/bin/umbriel-screenshot.sh window"
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
