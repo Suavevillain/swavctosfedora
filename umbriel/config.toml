@@ -52,7 +52,8 @@ autostart = [
     # Podman containers
     "podman start searxng",
     "podman start maloja",
-    "podman start glance"
+    "podman start glance",
+    "podman start multi-scrobbler"
 ]
 
 # xwayland = false
