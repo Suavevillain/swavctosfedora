@@ -353,9 +353,14 @@ scroll_button = "MouseMiddle"
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
 "Alt+Right" = "column-focus-tab-next"
 "Alt+Left" = "column-focus-tab-previous"
-"Mod+WheelUp" = "window-focus-up"
-"Mod+WheelDown" = "window-focus-down"
+#"Mod+WheelUp" = "window-focus-up"
+#"Mod+WheelDown" = "window-focus-down"
 "Mod+O" = { action = "overview-toggle", repeat = false }
+
+# Scroll wheel navigation
+"Mod+WheelUp" = "layout-scroll-up"
+"Mod+WheelDown" = "layout-scroll-down"
+
 
 # Workspaces
 # Move the whole workspace, retaining its name, layout, and windows.
