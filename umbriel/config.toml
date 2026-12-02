@@ -151,7 +151,7 @@ border_width = 5
 outer_border_width = 2
 corner_radius = 12
 drag_opacity = 0.85
-opaque_fullscreen = true
+opaque_fullscreen = false
 
 # Blur
 [appearance.blur]
@@ -504,7 +504,7 @@ blur = true
 # GNOME Files
 [[window_rule]]
 match.app_id = "^org.gnome.Nautilus$"
-opacity = 0.96
+opacity = 0.80
 blur = true
 
 # Zen
@@ -518,6 +518,12 @@ match.app_id = "^com[.]tomjwatson[.]Emote$"
 default_floating = true
 default_maximize = false
 default_floating_size_px = { width = 520, height = 620 }
+
+# Mixmusic
+[[window_rule]]
+match.app_id = "^mixmusic$"
+opacity = 0.80
+blur = true
 
 #Monitor Rules 
 #;----------------
