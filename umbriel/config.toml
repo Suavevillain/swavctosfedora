@@ -402,6 +402,9 @@ scroll_button = "MouseMiddle"
 mode = "scrolling"
 extent_presets = [0.333, 0.5, 0.667]
 
+[layout.master]
+position = "center"
+
 
 # What a tiled or stacking window's own maximize button does: "column" uses
 # normal layout maximize; "edges" fills the usable area without struts, gaps,
